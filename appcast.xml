@@ -4,23 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
-            <title>0.5.63</title>
-            <pubDate>Sat, 28 Nov 2026 10:38:50 -0800</pubDate>
-            <sparkle:version>71</sparkle:version>
-            <sparkle:shortVersionString>0.5.63</sparkle:shortVersionString>
+            <title>0.5.64</title>
+            <pubDate>Sun, 29 Nov 2026 19:24:46 -0800</pubDate>
+            <sparkle:version>72</sparkle:version>
+            <sparkle:shortVersionString>0.5.64</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.63
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.64
 
-- A reply from your iPhone to a Claude session in Side A no longer stops at a draft in its prompt: the draft goes into Claude's stash and comes back once the reply is in, and a reply left typed but unsent goes in when you retry it.
-- A reply from your iPhone never replaces a draft you already stashed in Claude with Ctrl+S.
-- When Side A can't type a reply into your own terminal, your iPhone can continue the session in Side A and send it there. Without tmux, the reply says to install it.
+- Settings > iPhone > Calls lets you call a session from Side A Remote and talk it through. It is off until you turn it on, and needs an OpenAI key. Claude on your own login works out what you're asking, and an instruction goes to the agent from your iPhone as the voice says it, unless it needs Face ID.
 
 macOS 14 or later. Apple Silicon and Intel. Free.
 ]]></description>
-            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.63/SideA-0.5.63-macOS-universal.dmg" length="34486286" type="application/octet-stream" sparkle:edSignature="GQj8uU5Mhg5MWrQlIqRmsavvEoR1xuMsaMT4waZoyrsp+f7un3oQ2KJK/FZDI2AT2oUC2nPz41c4MyOTyk64CQ=="></enclosure>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.64/SideA-0.5.64-macOS-universal.dmg" length="35538235" type="application/octet-stream" sparkle:edSignature="il3Jg9nl0uI7IYCPVfHHpEMtzDbYXHRenIYlTZwJsI8kVss7trDKv3wJ2zYlPXXP5KAEqyE2US9DTbFmyNYaAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nlEw3ADo2jhW5SQWic3SfAwMsypnp0HCjeNmpxmqod7fR0OZUqFPCJHD29d2E8yERP0HHuoH8L2bVlzz4EXWCw==
-length: 1704
+edSignature: ggQAwarj5+6MbNYE3/1vhysYqjc5K3rNI7kedrgu1K5FEQoEXYOXZgrOB7X/3CZw/CWtglu2q2Zf8UAqVRr0CQ==
+length: 1517
 -->
