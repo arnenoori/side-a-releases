@@ -4,21 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
-            <title>0.5.64</title>
-            <pubDate>Sun, 29 Nov 2026 19:24:46 -0800</pubDate>
-            <sparkle:version>72</sparkle:version>
-            <sparkle:shortVersionString>0.5.64</sparkle:shortVersionString>
+            <title>0.5.65</title>
+            <pubDate>Mon, 30 Nov 2026 01:08:44 -0800</pubDate>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>0.5.65</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.64
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.65
 
-- Settings > iPhone > Calls lets you call a session from Side A Remote and talk it through. It is off until you turn it on, and needs an OpenAI key. Claude on your own login works out what you're asking, and an instruction goes to the agent from your iPhone as the voice says it, unless it needs Face ID.
+- A session whose turn has ended, or that you stopped with Control-Z, no longer shows as working, and no longer keeps the Mac awake.
+- A reply of several lines from your iPhone now shows as read once Claude reads it, instead of staying sent or going again on a retry.
+- When Side A stops responding, Side A Remote hears that it is busy instead of waiting, and Side A keeps a record of what it was stuck on in its Logs folder.
+- A reply from your iPhone to a Codex session set to Approve for me, or one that can write outside its folder or use the network, now needs Face ID.
+- In a call from Side A Remote, Claude decides most requests in about a second.
 
 macOS 14 or later. Apple Silicon and Intel. Free.
 ]]></description>
-            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.64/SideA-0.5.64-macOS-universal.dmg" length="35538235" type="application/octet-stream" sparkle:edSignature="il3Jg9nl0uI7IYCPVfHHpEMtzDbYXHRenIYlTZwJsI8kVss7trDKv3wJ2zYlPXXP5KAEqyE2US9DTbFmyNYaAw=="></enclosure>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.65/SideA-0.5.65-macOS-universal.dmg" length="35853923" type="application/octet-stream" sparkle:edSignature="7u9ezG21CRAyiQmmGLDdeT5vIOoolCLEaJdkLJQiE0Uf3S3GVFLO0fwz/3RgPioQONYKapLTP/5frKe9ThjuDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ggQAwarj5+6MbNYE3/1vhysYqjc5K3rNI7kedrgu1K5FEQoEXYOXZgrOB7X/3CZw/CWtglu2q2Zf8UAqVRr0CQ==
-length: 1517
+edSignature: hmaniQyyARlAiOZA1arGNtvp+qLqHskX/XMD88SwVyUbJJdAWCQEJgdBFGDMOpzl0ghL4CrS6UHNOqwCEbe9AQ==
+length: 1867
 -->
