@@ -4,24 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
-            <title>0.5.67</title>
-            <pubDate>Mon, 30 Nov 2026 22:01:08 -0800</pubDate>
-            <sparkle:version>75</sparkle:version>
-            <sparkle:shortVersionString>0.5.67</sparkle:shortVersionString>
+            <title>0.5.68</title>
+            <pubDate>Tue, 01 Dec 2026 10:44:58 -0800</pubDate>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>0.5.68</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.67
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.68
 
-- Calls can be set up from your iPhone: a session's Call button shows whenever your Mac can make calls, and it asks for your OpenAI key, lets you swipe through all 37 voices and hear each one, then starts the call. Sending the key, turning calls on and removing the key each ask for Face ID.
-- Calls from Side A Remote no longer end the moment they start on an iPhone. A call that can't start says why on its screen.
-- A reply from your iPhone is no longer typed after something already sitting in a session's prompt in Side A's terminals or your own tmux. If Side A can't set the draft aside, the reply comes back to your iPhone unsent.
-- A reply that went in together with a draft now shows once in Side A Remote, as the session received it, instead of twice.
+- Side A no longer types replies into a session in a Ghostty tab, where it can't see a draft already in the prompt and the session could get both as one message. Continue the session on your iPhone, or run it in tmux, to reply to it there.
+- A reply from your iPhone with photos and no text is now sent.
+- Restarting a session keeps the old one running if the new one stops as it starts.
+- On a call, the voice no longer says an instruction was sent when your Mac refused it. Replacing the OpenAI key ends a call using the old one.
+- A session moved to a second computer and on to a third can be moved straight back to the first.
+- With Host terminal sessions on, a `claude` or `codex` alias in `~/.zshrc` that sets variables still reaches the real CLI.
+- Slash commands keep their arguments in History, in search and on your iPhone.
 
 macOS 14 or later. Apple Silicon and Intel. Free.
 ]]></description>
-            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.67/SideA-0.5.67-macOS-universal.dmg" length="36401826" type="application/octet-stream" sparkle:edSignature="AoOMt3pobTjCdCc8TD41eCLEe1T3ekbpWYEQp1J+62VPk1grN52pXX8j52lUN6qDF97/ea0Qg7tyebhpicxhDA=="></enclosure>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.68/SideA-0.5.68-macOS-universal.dmg" length="36458141" type="application/octet-stream" sparkle:edSignature="n15yrjCK+jXmfWEGfVW/e9rXT0VI8aYYQQe3Jl1Lwb5P6mKGkn3VEf/gEXrM7rfDti/OGQZ3cMwyTlBGfWQiDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BRDs4f5IBE++rVc3HjO2qpleVBR0kvAn3jEomC3BPILJk+TEi0YitpU5UFgZUZL8AQkT/x0gI+VWIrfzsRWrBA==
-length: 1974
+edSignature: yWxq93Bonmyym+KG/KkIfD3G5jZ64hLlgujOqqYIi9yAKswkCrhnk1jrIq+IE8GJPvW6ntm+R++qM3YL+V4eBQ==
+length: 2046
 -->
