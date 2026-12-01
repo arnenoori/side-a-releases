@@ -4,25 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
-            <title>0.5.65</title>
-            <pubDate>Mon, 30 Nov 2026 01:08:44 -0800</pubDate>
-            <sparkle:version>73</sparkle:version>
-            <sparkle:shortVersionString>0.5.65</sparkle:shortVersionString>
+            <title>0.5.66</title>
+            <pubDate>Mon, 30 Nov 2026 16:08:33 -0800</pubDate>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>0.5.66</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.65
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.66
 
-- A session whose turn has ended, or that you stopped with Control-Z, no longer shows as working, and no longer keeps the Mac awake.
-- A reply of several lines from your iPhone now shows as read once Claude reads it, instead of staying sent or going again on a retry.
-- When Side A stops responding, Side A Remote hears that it is busy instead of waiting, and Side A keeps a record of what it was stuck on in its Logs folder.
-- A reply from your iPhone to a Codex session set to Approve for me, or one that can write outside its folder or use the network, now needs Face ID.
-- In a call from Side A Remote, Claude decides most requests in about a second.
+- Calling a session that runs without asking, such as one in bypass permissions, asks for Face ID once at the start instead of for every instruction. The call screen says "Sends without confirming" throughout, and tapping it goes back to confirming each one. Commands that start with ! or / still ask every time.
+- Quitting a session whose turn has ended while a background job it started still runs now asks first.
+- A reply from your iPhone to a Codex session whose mode Side A can't read now needs Face ID.
+- A reply that starts with ! behind an accent mark or an invisible character now needs Face ID like any other shell command.
 
 macOS 14 or later. Apple Silicon and Intel. Free.
 ]]></description>
-            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.65/SideA-0.5.65-macOS-universal.dmg" length="35853923" type="application/octet-stream" sparkle:edSignature="7u9ezG21CRAyiQmmGLDdeT5vIOoolCLEaJdkLJQiE0Uf3S3GVFLO0fwz/3RgPioQONYKapLTP/5frKe9ThjuDw=="></enclosure>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.66/SideA-0.5.66-macOS-universal.dmg" length="35971896" type="application/octet-stream" sparkle:edSignature="Rn6vmLk/02Hyr1AyGKwId0+y+lRJNQU2XIU1xb3/Pl2+MCrHsjwUgPVZmqsIdJRfKnAgoGavV9GP6Xhay1RQCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hmaniQyyARlAiOZA1arGNtvp+qLqHskX/XMD88SwVyUbJJdAWCQEJgdBFGDMOpzl0ghL4CrS6UHNOqwCEbe9AQ==
-length: 1867
+edSignature: 4uHHrx+7RYR8sxuUQZ0uOHvaRMcaxvxUZtx3SjY7hhMhsynFR6aZ3qqzeViVsuSghfcCxOBn0vA6YHa62+2QCA==
+length: 1847
 -->
