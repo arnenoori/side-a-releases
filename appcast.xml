@@ -4,24 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
-            <title>0.5.66</title>
-            <pubDate>Mon, 30 Nov 2026 16:08:33 -0800</pubDate>
-            <sparkle:version>74</sparkle:version>
-            <sparkle:shortVersionString>0.5.66</sparkle:shortVersionString>
+            <title>0.5.67</title>
+            <pubDate>Mon, 30 Nov 2026 22:01:08 -0800</pubDate>
+            <sparkle:version>75</sparkle:version>
+            <sparkle:shortVersionString>0.5.67</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.66
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.67
 
-- Calling a session that runs without asking, such as one in bypass permissions, asks for Face ID once at the start instead of for every instruction. The call screen says "Sends without confirming" throughout, and tapping it goes back to confirming each one. Commands that start with ! or / still ask every time.
-- Quitting a session whose turn has ended while a background job it started still runs now asks first.
-- A reply from your iPhone to a Codex session whose mode Side A can't read now needs Face ID.
-- A reply that starts with ! behind an accent mark or an invisible character now needs Face ID like any other shell command.
+- Calls can be set up from your iPhone: a session's Call button shows whenever your Mac can make calls, and it asks for your OpenAI key, lets you swipe through all 37 voices and hear each one, then starts the call. Sending the key, turning calls on and removing the key each ask for Face ID.
+- Calls from Side A Remote no longer end the moment they start on an iPhone. A call that can't start says why on its screen.
+- A reply from your iPhone is no longer typed after something already sitting in a session's prompt in Side A's terminals or your own tmux. If Side A can't set the draft aside, the reply comes back to your iPhone unsent.
+- A reply that went in together with a draft now shows once in Side A Remote, as the session received it, instead of twice.
 
 macOS 14 or later. Apple Silicon and Intel. Free.
 ]]></description>
-            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.66/SideA-0.5.66-macOS-universal.dmg" length="35971896" type="application/octet-stream" sparkle:edSignature="Rn6vmLk/02Hyr1AyGKwId0+y+lRJNQU2XIU1xb3/Pl2+MCrHsjwUgPVZmqsIdJRfKnAgoGavV9GP6Xhay1RQCA=="></enclosure>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.67/SideA-0.5.67-macOS-universal.dmg" length="36401826" type="application/octet-stream" sparkle:edSignature="AoOMt3pobTjCdCc8TD41eCLEe1T3ekbpWYEQp1J+62VPk1grN52pXX8j52lUN6qDF97/ea0Qg7tyebhpicxhDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4uHHrx+7RYR8sxuUQZ0uOHvaRMcaxvxUZtx3SjY7hhMhsynFR6aZ3qqzeViVsuSghfcCxOBn0vA6YHa62+2QCA==
-length: 1847
+edSignature: BRDs4f5IBE++rVc3HjO2qpleVBR0kvAn3jEomC3BPILJk+TEi0YitpU5UFgZUZL8AQkT/x0gI+VWIrfzsRWrBA==
+length: 1974
 -->
