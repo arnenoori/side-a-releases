@@ -4,26 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
-            <title>0.5.71</title>
-            <pubDate>Tue, 01 Dec 2026 23:07:20 -0800</pubDate>
-            <sparkle:version>79</sparkle:version>
-            <sparkle:shortVersionString>0.5.71</sparkle:shortVersionString>
+            <title>0.5.72</title>
+            <pubDate>Fri, 04 Dec 2026 03:24:52 -0800</pubDate>
+            <sparkle:version>80</sparkle:version>
+            <sparkle:shortVersionString>0.5.72</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.71
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.72
 
-- Settings is now a sidebar: Accounts, Autopilot, Pool and Usage; Sessions, Terminal, Notch and Notifications; iPhone and Computers; General. Search finds a setting and takes you to its row, and a badge on a pane shows when something in it needs you.
-- An account's details, limits and actions open from the info button on its row.
-- Each setting has one home. Setup's rows are now under Terminal and Sessions, the island's under Notch, and linked computers have their own pane.
-- Turning on Pool mode says what it does and asks first.
-- Claude and Codex are shown with their own marks in the island, session lists, the session window and the menu bar.
-- Icons that change in place, such as a session's status, now change smoothly.
+- Search is much faster on Mac and Side A Remote, cancels an older search as soon as you type a new one, and caches recent results.
+- Opening a conversation, switching sessions and reading live replies are faster, without repeated transcript reloads as a session works.
+- Clean Up scans disk usage in one pass across all time windows and checks worktrees in parallel, and starting a new session or opening History uses warm caches instead of rescanning every time.
+- Switching panes in Settings is immediate, with no one-frame flash, no hidden background polling, and shorter, clearer descriptions.
+- Settings search opens clicked results directly, keeps search history working, finds eleven settings that were missing from search, routes Wi-Fi queries to iPhone, and no longer leaves stray highlight boxes.
+- On Side A Remote, pinning, archiving, renaming, switching models, quitting sessions, managing queued messages and toggling Calls, Autopilot or Rotation update immediately and roll back if the Mac refuses.
+- Forking a Codex session keeps the session's account, and signing out of an account clears stale usage state.
 
 macOS 14 or later. Apple Silicon and Intel. Free.
 ]]></description>
-            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.71/SideA-0.5.71-macOS-universal.dmg" length="37432654" type="application/octet-stream" sparkle:edSignature="6kotXrdCcaxsRXlxDp50kmH6X27/gCT1Gd/WrPN1xBj9CqrN9aETtMv4cvJ0Nrjn9IfywG/GJ6xmFThiL04yBw=="></enclosure>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.72/SideA-0.5.72-macOS-universal.dmg" length="37679788" type="application/octet-stream" sparkle:edSignature="96vepYvKsU7tq2izFIAJri368NDnQFDT7RW+IDUUDAl0aopTx5JrOijRuiVcj3xINLk4gmuBh8x/V4+Wo3T/Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jujFDdW5/wapw7+siQeDPJWCx1YcY3gDktM4YD8jb/KXOyqFgg0whvkyYcTiA6aQy/ht8LFvWXoM4dPWoPBSBw==
-length: 1944
+edSignature: LvPPpFvPaj55gd3xto8NdJe/eYXEIB+a46denwFlqhtXiRor1VqwFRhtVlfKeJmRDAHA4SjjWbufNQX0jKmNBw==
+length: 2338
 -->
