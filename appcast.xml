@@ -4,23 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
-            <title>0.5.73</title>
-            <pubDate>Fri, 04 Dec 2026 19:11:20 -0800</pubDate>
-            <sparkle:version>81</sparkle:version>
-            <sparkle:shortVersionString>0.5.73</sparkle:shortVersionString>
+            <title>0.5.74</title>
+            <pubDate>Mon, 07 Dec 2026 11:54:17 -0800</pubDate>
+            <sparkle:version>82</sparkle:version>
+            <sparkle:shortVersionString>0.5.74</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.73
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.74
 
-- Settings now has a Providers pane for configuring built-in agents, adding official ACP Registry or custom ACP agents, testing connections inline, and storing environment secrets in Keychain.
-- Antigravity is now a first-class agent across accounts, menu bar usage (Gemini and Claude/GPT limits), Notch CLI requests, hosted sessions, Side A Remote, and sidead.
-- First-time setup opens an animated welcome flow that asks whether to attach Side A to the Dock or keep it in the menu bar, and whether to open Side A at login. You can reopen it anytime from Help › Welcome to Side A….
+- Pool mode now streams upstream responses in chunks instead of byte-by-byte, uses hardware zlib CRC32 for gzip, and avoids copying multi-megabyte request bodies or full-JSON metadata parses on every turn.
+- Live session polling, transcript indexing, and Notch permission hooks now read only newly appended transcript bytes instead of rescanning megabytes on every tick, skip full-blob subagent scans once named, and avoid blocking full-database vacuums or redundant FTS title rewrites.
+- Moved file watching, transcript/pricing/usage decoding, and Keep Awake scans off the main thread, eliminated main-thread `attributesOfItem` directory-service lookups and idle global mouse-move wakeups, and paused animations and polling when windows or panels are hidden.
 
 macOS 14 or later. Apple Silicon and Intel. Free.
 ]]></description>
-            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.73/SideA-0.5.73-macOS-universal.dmg" length="40223638" type="application/octet-stream" sparkle:edSignature="Cacy6WS14+boZW2H9ujvQO50JTDvHsC1ADHyNNru5R8kegO+ookG8nJ4eueAR5ImFfGJNwcvq3UJEqPrXI+iCA=="></enclosure>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.74/SideA-0.5.74-macOS-universal.dmg" length="40390757" type="application/octet-stream" sparkle:edSignature="TpPfWvB+cTHI9h6orHTjQ1zegSskrZMCeAVYbqcTCIKvnZjAntAazgnghh8Vau/tT2yyll9XmZDYUKL9NfqZAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gNLh0FaN7GPIm6WhU/uUMJY0/6yJVicXBasvFZMbKwNm8yer+R8iR1XsBTyACVGfbL7JaVyDLsXMKWQsfnuaBA==
-length: 1798
+edSignature: dye8Xd6w+oi3WPLEREali8i3Q/+GBEzCtD2pmI2FdABS1tVTUF1TXOA2JNdRdbd1LU4QYdbcE8fpKrxNFJ1wBg==
+length: 1972
 -->
