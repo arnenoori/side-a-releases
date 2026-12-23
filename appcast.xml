@@ -6,22 +6,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
+            <title>0.5.76</title>
+            <pubDate>Wed, 23 Dec 2026 10:01:35 -0800</pubDate>
+            <link>https://getsidea.com</link>
+            <sparkle:version>84</sparkle:version>
+            <sparkle:shortVersionString>0.5.76</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.76
+
+- **Lighter on your Claude Code sessions:** The status line wrapper starts no processes of its own, and a tool call starts the Notch's mail check only when a note or a stop is waiting. On a busy Mac a status line redraw took about 30% less time.
+- **No leftover background hooks:** Side A's hooks leave when their session ends before they start, instead of waiting forever.
+- **Steadier updates:** The Quit & Refresh prompt stays usable if a refresh fails, installing on quit no longer collides with a silent update, and Side A goes back to checking for updates if a rollback at launch can't run.
+- **Visual changelog:** Release notes for a version now open at getsidea.com/changelog/.
+
+macOS 14 or later. Apple Silicon and Intel. Free.
+]]></description>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.76/SideA-0.5.76-macOS-universal.tar.xz" length="28047296" type="application/octet-stream" sparkle:edSignature="lVqyADHccSZ6BkczOPUyddm+q3tqYlW/9TE0CsrPpSq/XjZkbqk9ysCSHfrW+EBXo2SPeWTxd5OI2H9P2zG7BQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.76/SideA84-83.delta" sparkle:deltaFrom="83" length="5378818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JzQtzuqzsVn2VA/pxnVL5JEMDGC0xvQ6S+h27qN4+gZWTuUxtuKSjP5snUzKg2CEU/XbMAO6KtWOodS+jbVbCw=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.76/SideA84-82.delta" sparkle:deltaFrom="82" length="13666374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mjfZJlbR6weeXeznarB2QkDcHLm6s+8znxCVIyVW7wfIrOPc4aCDq1E9U82LPr6CoJXOkudHCPGALpBhVulSBw=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.76/SideA84-81.delta" sparkle:deltaFrom="81" length="14123622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0wMjFRS5kUVUGo9tj4CH+aEdsXmwKZKmvHsJ6X+E4d7e2D3imWVALMpohktQBCjyK54TdJXCM0XZ+jjY801XCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5.75</title>
             <pubDate>Sat, 19 Dec 2026 18:19:53 -0800</pubDate>
             <link>https://getsidea.com</link>
             <sparkle:version>83</sparkle:version>
             <sparkle:shortVersionString>0.5.75</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.75
-
-- **Binary-delta updater with automatic rollback:** Updates now download compact `.delta` patches instead of the full archive, jump straight to the latest release if newer versions arrive while an update is staged, show a non-blocking Quit & Refresh prompt after 4 hours of continuous activity, and automatically restore your last working copy if a new build fails to start.
-- **Queue-as-default & progressive tips:** Choose Queue as your default while a session is working (with `⌥↩` and send-menu overrides), plus compact one-time inline tips above the composer and session list to discover queueing and Board view.
-- **Quiet sleep & connection reliability:** Pauses the relay tunnel while your Mac sleeps so Power Nap wakes never trigger false "gone quiet" alerts, stops alerting on intentional sleep, eliminates main-thread sleep stalls and relay eviction storms, and keeps Tailscale listeners intact across network probes.
-- **Workspace & Sessions upgrades:** Quiet Dual `Sessions | Board` switcher (`⌘B`), collapsible Changes Inspector (`⌥⌘0`) with synced Viewed checkmarks, live PR and CI check actions, warm prompt-cache timers, Quick Commands, `sidea` CLI, and Side A Doctor (`⌘K > Side A Doctor`).
-- **Autopilot & session recovery:** Stays on the active account until Move at (97% default), picks the soonest-resetting account with real headroom, and auto-resumes Claude Code sessions after account swaps when "Continue stopped sessions" is on.
-
-macOS 14 or later. Apple Silicon and Intel. Free.
-]]></description>
             <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.75/SideA-0.5.75-macOS-universal.tar.xz" length="28095380" type="application/octet-stream" sparkle:edSignature="yGr5NVlQKr3r75fTkaNlkI2W32W/K/R9tIKw+FQ8CT+o9YAvBS07hLp24bMyVeYJLTseh84zRZ4PtvxRzAyWCw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.75/SideA83-82.delta" sparkle:deltaFrom="82" length="13646846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FyhsSWhYXm6ZUkpnRC3F15mkQ0tQAPXHmkZa8tl0FKMCCMTOdADCZDzj5rKT9iUaeTbVupZBzR/hH7e+VkrpDQ=="/>
@@ -47,6 +60,6 @@ macOS 14 or later. Apple Silicon and Intel. Free.
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ohzIQNWOsyo1Y9b8+mS1OcTsVwkhGDXOU7FuR3GAmK2aTL3M/mmBxIWMCXBaCb1R3P2YHKeo72j70zjAI1HZBg==
-length: 7507
+edSignature: voREMuK1ZWD9o54nYr39877PVamM9uj2s1/9trZkHNN/2vsk08VDYZmFtr2SmzFqzt81siOjnqbzzm7dXGffCQ==
+length: 8691
 -->
