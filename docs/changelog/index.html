@@ -44,7 +44,7 @@
           <div class="cl-hero-title">
             <h1>Changelog</h1>
             <p class="cl-meta">
-              <span class="cl-live" id="cl-live-badge" role="status">83 releases</span>
+              <span class="cl-live" id="cl-live-badge" role="status">84 releases</span>
               <a href="https://github.com/arnenoori/side-a-releases/releases" target="_blank" rel="noopener">GitHub Releases</a>
               <span class="cl-sep" aria-hidden="true">·</span>
               <a href="https://github.com/arnenoori/side-a-source/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Raw CHANGELOG.md</a>
@@ -71,7 +71,27 @@
       </section>
 
       <section class="cl-timeline" id="cl-timeline" aria-label="Release history">
-        <article class="cl-entry" id="v0.5.75" data-channel="mac" data-version="0.5.75" data-platforms="mac iphone">
+        <article class="cl-entry" id="v0.5.76" data-channel="mac" data-version="0.5.76" data-platforms="mac">
+  <aside class="cl-rail">
+    <div class="cl-rail-inner">
+      <div class="cl-ver-row">
+        <a class="cl-ver" href="#v0.5.76" data-permalink="v0.5.76">0.5.76</a>
+      </div>
+      <time datetime="2026-12-22">Dec 22, 2026</time>
+      <div class="cl-chips"><span class="cl-chip cl-chip-mac">Mac</span></div>
+      <div class="cl-links">
+        <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/v0.5.76" target="_blank" rel="noopener">Release ↗</a>
+        <a href="https://github.com/arnenoori/side-a-source/blob/main/CHANGELOG.md#0576--2026-12-22" target="_blank" rel="noopener">Markdown</a>
+      </div>
+    </div>
+  </aside>
+  <div class="cl-body">
+    
+    <ul class="cl-highlights"><li class="cl-has-lead"><strong class="cl-lead">Lighter on your Claude Code sessions</strong><span class="cl-text">The status line wrapper starts no processes of its own, and a tool call starts the Notch&#39;s mail check only when a note or a stop is waiting. On a busy Mac a status line redraw took about 30% less time.</span></li><li class="cl-has-lead"><strong class="cl-lead">No leftover background hooks</strong><span class="cl-text">Side A&#39;s hooks leave when their session ends before they start, instead of waiting forever.</span></li><li class="cl-has-lead"><strong class="cl-lead">Steadier updates</strong><span class="cl-text">The Quit &amp; Refresh prompt stays usable if a refresh fails, installing on quit no longer collides with a silent update, and Side A goes back to checking for updates if a rollback at launch can&#39;t run.</span></li><li class="cl-has-lead"><strong class="cl-lead">Visual changelog</strong><span class="cl-text">Release notes for a version now open at getsidea.com/changelog/.</span></li></ul>
+    <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">4 changes</span></summary><ul class="cl-detail-list"><li>Side A now adds much less work to a Claude Code session: its status line wrapper starts no processes of its own, and a tool call starts the Notch&#39;s mail check only when a note or a stop is waiting.</li><li>Side A&#39;s background hooks now leave when their session ends before they start, instead of waiting forever.</li><li>Updates now open the visual changelog on getsidea.com/changelog/ when you click release notes for a version.</li><li>Updates now keep the Quit &amp; Refresh prompt actionable if a manual refresh fails, prevent quit-time installs from colliding with an in-progress silent handoff, and recover cleanly to check for newer updates if a launch-time rollback cannot run.</li></ul></details>
+  </div>
+</article>
+<article class="cl-entry" id="v0.5.75" data-channel="mac" data-version="0.5.75" data-platforms="mac iphone">
   <aside class="cl-rail">
     <div class="cl-rail-inner">
       <div class="cl-ver-row">
@@ -283,7 +303,7 @@
     <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">8 changes</span></summary><ul class="cl-detail-list"><li>Search is much faster on both Mac and Side A Remote, cancels an older search as soon as you type a new one, and caches recent results.</li><li>Opening a conversation, switching between sessions and reading new messages while a session works are faster on both Mac and Side A Remote: Side A no longer reloads a transcript several times when a session opens or streams, reads only new entries as a turn runs, and keeps recent conversations warm on your iPhone.</li><li>Starting a new hosted session and opening Clean Up or History are much faster: Clean Up now scans disk usage in one pass for all time windows and checks worktrees in parallel, and Side A caches recent project, model and cleanup lookups instead of rescanning on every open.</li><li>Switching panes in Settings is immediate, with no one-frame flash when changing tabs, no background polling in panes you aren&#39;t looking at, and shorter, clearer descriptions.</li><li>Settings search now opens the setting you click directly, keeps your search history working, finds the eleven settings that were missing from search, routes Wi-Fi queries to iPhone, and no longer leaves stray highlight boxes or flashes dialogs when closing.</li><li>On Side A Remote, pinning, archiving, renaming, switching models, quitting sessions, managing queued messages and toggling Calls, Autopilot or Rotation update immediately instead of waiting for your Mac to answer, and roll back if the Mac refuses.</li><li>On Side A Remote, Settings no longer stutters while a session is streaming, and the Calls settings row no longer jumps or retries continuously while your Mac is offline.</li><li>Forking a Codex session from your iPhone or Mac now keeps the session&#39;s account instead of failing with a missing-account error, and signing out of an account clears its stale usage state cleanly.</li></ul></details>
   </div>
 </article>
-<article class="cl-entry" id="v0.5.71" data-channel="mac" data-version="0.5.71" data-platforms="mac iphone">
+<article class="cl-entry" id="v0.5.71" data-channel="mac" data-version="0.5.71" data-platforms="mac iphone" hidden data-archive="true">
   <aside class="cl-rail">
     <div class="cl-rail-inner">
       <div class="cl-ver-row">
@@ -1829,7 +1849,7 @@
       <p class="cl-empty" id="cl-empty" hidden>No releases match that filter.</p>
 
       <div class="cl-archive-bar" id="cl-archive-bar">
-        <button type="button" class="cl-show-all" id="cl-show-all">Show all 75 earlier releases</button>
+        <button type="button" class="cl-show-all" id="cl-show-all">Show all 76 earlier releases</button>
       </div>
     </main>
 
