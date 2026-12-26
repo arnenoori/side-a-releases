@@ -6,21 +6,46 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
+            <title>0.5.77</title>
+            <pubDate>Fri, 25 Dec 2026 16:12:13 -0800</pubDate>
+            <link>https://getsidea.com</link>
+            <sparkle:version>85</sparkle:version>
+            <sparkle:shortVersionString>0.5.77</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.77
+
+- **Answer from the Sessions window:** Allow or deny what Claude Code and Codex ask for, and answer Claude's questions, without the notch or a phone. The menu shows which sessions wait and what they ask, and ⌘K finds actions, accounts and settings too.
+- **Your sessions run in Side A:** Sessions you start there run in Side A itself, so the mode, account and worktree you pick apply. Opening them in your terminal is a choice.
+- **One account per project:** Keep a project on one Claude account; its sessions wait for that account when it is full instead of moving.
+- **Calmer Autopilot:** It changes accounts much less often, and no longer moves on old or missing readings.
+- **Mad Max, off until you turn it on:** Accepts permission requests for you, with guards for things like `rm -rf`, force pushes and credentials files.
+- **Better with your iPhone:** Name paired phones, unpair them at once, scroll back in the iPhone's terminal, and open Side A Remote even while the Mac's app is stuck. Get version 1.6 of the iPhone app for all of it.
+- **An easier start:** Setup can be skipped or continued later. When you pick an account for your terminal, Side A asks before it adds its line to `~/.zshrc`.
+- **Fixes:** Account logins, conversations and ignored files such as `.env` are safer during moves and clean-ups. Side A uses much less processor time, and later updates download as small patches again.
+
+macOS 14 or later. Apple Silicon and Intel. Free.
+]]></description>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA-0.5.77-macOS-universal.tar.xz" length="29295484" type="application/octet-stream" sparkle:edSignature="jkNjwqNJ3E0tYQvAOtD6HD/pOWRiwtAxmGzE57k+tIr3Ry2hCqUgMeg1cWDsLaTfRMZllDPN7KdGp+1WkOuwAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-84.delta" sparkle:deltaFrom="84" length="11885506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rRfAD9vjT156ZPr3MG+pXsXHnVdactMkh7mRRhOKQk+5VXg85tA2TC/n3Hm1ehg5Jat/O5duBMQ1lAXZM78nCw=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-83.delta" sparkle:deltaFrom="83" length="12026930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k+gYRR1S2+t2An0BSLhdK6mkVLL1R66lWduj1LKSytn8HJb5koIkCp5BrXdiaOS23ebyifXWrCkHq9yM57HdDQ=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-82.delta" sparkle:deltaFrom="82" length="16380530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ONwWnaTE2qNXnGlwXwtOBfLH6n5QrsS05ZB5ihCb1hQ58nU4JLfoAfy8TVOEqD4kq6sWnuK8GwjPQPBfQn3dAA=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-81.delta" sparkle:deltaFrom="81" length="16690518" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EIMctAATm04QBLOpcsKyEjBKCuaYi/08fmjNREQCOd5pzvVahtZ9ELIdp3C4P05tI1nOJ0ZVytHsKcT9OczCBg=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-80.delta" sparkle:deltaFrom="80" length="18318122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V060XZKDSQo4AXx+0rCGUCM9qAC6vDqNfCEcfsEFi1O9JQu7yPK4bwabJ/FrnR8Z7ZzAKcezdwyLyjXaVkZ9CQ=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-79.delta" sparkle:deltaFrom="79" length="19067654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xaO/IV5H645GaPrzZnXa0dThJy7BAaO04wd8ubkv98vlBW3PJ2MuKnYCeOsYIOe9jiZyuYI+b55H0WVwZQqhDg=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-78.delta" sparkle:deltaFrom="78" length="19908126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nODiI8pbiNGSubNR+QU6pmMlZPQGKXcsShk/SSOtKbUFQMY9kZtdB1WlIHJ1utsKkrhdhpb/VusEt+4Oi/WeDA=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-77.delta" sparkle:deltaFrom="77" length="19912306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ozAcC8ARmbnLOZAgZ8J1MzypQzx9AvHNe+fdty3Fil3GDl7t24knxtyMPUn2vs8/FR3SQ2HEzWndWctmVw/IDA=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-76.delta" sparkle:deltaFrom="76" length="20439366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZAQC6QNOs6nlXiziIQYqRZs1CVz8eokY1xI7FN2U/pvZQagZT1w0CoUQY6UuoVyFhETc3O6Y9HYHC4iX5bNXDg=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-75.delta" sparkle:deltaFrom="75" length="20563750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DkmVyP30cF5sob6+pjyZf8tKvOtlV77NSDiyq5O/Lc5CTIx9mlF+FMIJy+bg0l9nZ4Jv9eU+SlLwtd+MHrldBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5.76</title>
             <pubDate>Wed, 23 Dec 2026 10:01:35 -0800</pubDate>
             <link>https://getsidea.com</link>
             <sparkle:version>84</sparkle:version>
             <sparkle:shortVersionString>0.5.76</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.76
-
-- **Lighter on your Claude Code sessions:** The status line wrapper starts no processes of its own, and a tool call starts the Notch's mail check only when a note or a stop is waiting. On a busy Mac a status line redraw took about 30% less time.
-- **No leftover background hooks:** Side A's hooks leave when their session ends before they start, instead of waiting forever.
-- **Steadier updates:** The Quit & Refresh prompt stays usable if a refresh fails, installing on quit no longer collides with a silent update, and Side A goes back to checking for updates if a rollback at launch can't run.
-- **Visual changelog:** Release notes for a version now open at getsidea.com/changelog/.
-
-macOS 14 or later. Apple Silicon and Intel. Free.
-]]></description>
             <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.76/SideA-0.5.76-macOS-universal.tar.xz" length="28047296" type="application/octet-stream" sparkle:edSignature="lVqyADHccSZ6BkczOPUyddm+q3tqYlW/9TE0CsrPpSq/XjZkbqk9ysCSHfrW+EBXo2SPeWTxd5OI2H9P2zG7BQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.76/SideA84-83.delta" sparkle:deltaFrom="83" length="5378818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JzQtzuqzsVn2VA/pxnVL5JEMDGC0xvQ6S+h27qN4+gZWTuUxtuKSjP5snUzKg2CEU/XbMAO6KtWOodS+jbVbCw=="/>
@@ -60,6 +85,6 @@ macOS 14 or later. Apple Silicon and Intel. Free.
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: voREMuK1ZWD9o54nYr39877PVamM9uj2s1/9trZkHNN/2vsk08VDYZmFtr2SmzFqzt81siOjnqbzzm7dXGffCQ==
-length: 8691
+edSignature: lW6KXSiQvw3CJKhR8pK+NOo+UIFMadItf/y0PDE1R2TyKUtHp4rO151vxA2t32ODuMk/h9GCmWNTUOB0Z5V/DA==
+length: 14250
 -->
