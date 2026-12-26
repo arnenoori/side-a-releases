@@ -19,10 +19,10 @@
   <link rel="canonical" href="https://getsidea.com/changelog/" />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <title>Changelog · Side A</title>
-  <script type="module" crossorigin src="../assets/changelog-8Can76Zk.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/release-B8xN-1T0.js">
-  <link rel="stylesheet" crossorigin href="../assets/changelog-X3XEcBpZ.css">
-  <link rel="stylesheet" crossorigin href="../assets/style-DrHXfOF-.css">
+  <script type="module" crossorigin src="../assets/changelog-CXaKHLaG.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/release-Ryam7zSp.js">
+  <link rel="stylesheet" crossorigin href="../assets/changelog-FzzBB73n.css">
+  <link rel="stylesheet" crossorigin href="../assets/style-CULGaddz.css">
 </head>
 <body>
   <div class="page">
@@ -44,7 +44,7 @@
           <div class="cl-hero-title">
             <h1>Changelog</h1>
             <p class="cl-meta">
-              <span class="cl-live" id="cl-live-badge" role="status">84 releases</span>
+              <span class="cl-live" id="cl-live-badge" role="status">85 releases</span>
               <a href="https://github.com/arnenoori/side-a-releases/releases" target="_blank" rel="noopener">GitHub Releases</a>
               <span class="cl-sep" aria-hidden="true">·</span>
               <a href="https://github.com/arnenoori/side-a-source/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Raw CHANGELOG.md</a>
@@ -71,7 +71,27 @@
       </section>
 
       <section class="cl-timeline" id="cl-timeline" aria-label="Release history">
-        <article class="cl-entry" id="v0.5.76" data-channel="mac" data-version="0.5.76" data-platforms="mac">
+        <article class="cl-entry" id="v0.5.77" data-channel="mac" data-version="0.5.77" data-platforms="mac iphone linux">
+  <aside class="cl-rail">
+    <div class="cl-rail-inner">
+      <div class="cl-ver-row">
+        <a class="cl-ver" href="#v0.5.77" data-permalink="v0.5.77">0.5.77</a>
+      </div>
+      <time datetime="2026-12-25">Dec 25, 2026</time>
+      <div class="cl-chips"><span class="cl-chip cl-chip-mac">Mac</span><span class="cl-chip cl-chip-iphone">iPhone</span><span class="cl-chip cl-chip-linux">Linux &amp; WSL</span></div>
+      <div class="cl-links">
+        <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/v0.5.77" target="_blank" rel="noopener">Release ↗</a>
+        <a href="https://github.com/arnenoori/side-a-source/blob/main/CHANGELOG.md#0577--2026-12-25" target="_blank" rel="noopener">Markdown</a>
+      </div>
+    </div>
+  </aside>
+  <div class="cl-body">
+    
+    <ul class="cl-highlights"><li class="cl-has-lead"><strong class="cl-lead">Answer from the Sessions window</strong><span class="cl-text">Allow or deny what Claude Code and Codex ask for, and answer Claude&#39;s questions, without the notch or a phone. The menu shows which sessions wait and what they ask, and ⌘K finds actions, accounts and settings too.</span></li><li class="cl-has-lead"><strong class="cl-lead">Your sessions run in Side A</strong><span class="cl-text">Sessions you start there run in Side A itself, so the mode, account and worktree you pick apply. Opening them in your terminal is a choice.</span></li><li class="cl-has-lead"><strong class="cl-lead">One account per project</strong><span class="cl-text">Keep a project on one Claude account; its sessions wait for that account when it is full instead of moving.</span></li><li class="cl-has-lead"><strong class="cl-lead">Calmer Autopilot</strong><span class="cl-text">It changes accounts much less often, and no longer moves on old or missing readings.</span></li><li class="cl-has-lead"><strong class="cl-lead">Mad Max, off until you turn it on</strong><span class="cl-text">Accepts permission requests for you, with guards for things like <code>rm -rf</code>, force pushes and credentials files.</span></li><li class="cl-has-lead"><strong class="cl-lead">Better with your iPhone</strong><span class="cl-text">Name paired phones, unpair them at once, scroll back in the iPhone&#39;s terminal, and open Side A Remote even while the Mac&#39;s app is stuck. Get version 1.6 of the iPhone app for all of it.</span></li><li class="cl-has-lead"><strong class="cl-lead">An easier start</strong><span class="cl-text">Setup can be skipped or continued later. When you pick an account for your terminal, Side A asks before it adds its line to <code>~/.zshrc</code>.</span></li><li class="cl-has-lead"><strong class="cl-lead">Fixes</strong><span class="cl-text">Account logins, conversations and ignored files such as <code>.env</code> are safer during moves and clean-ups. Side A uses much less processor time, and later updates download as small patches again.</span></li></ul>
+    <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">43 changes</span></summary><ul class="cl-detail-list"><li>Answer Claude and Codex in the Sessions window, without the notch or a phone: press Connect on a waiting Claude session, or turn on &quot;Answer Claude Code in Side A&quot; or &quot;Answer Codex in Side A&quot; with Configure… in Settings &gt; Providers. ⌘↩, ⌘⌫ and 1 to 4 answer too, and &quot;Always&quot; names what it allows.</li><li>Sessions you start in Side A now run in Side A, so mode, account and worktree always work. Opening them in your terminal is a choice, not the default.</li><li>The menu shows which sessions wait for you and what they ask, and you can allow or deny plain commands there. The menu bar icon shows how many are waiting.</li><li>⌘K also finds actions, accounts and settings, and shows each action&#39;s shortcut.</li><li>While Sessions or Settings is open, Side A is in ⌘Tab and shows its menus. The menu and the Sessions window open without a tour or tips drawn over them.</li><li>The first run comes back where it stopped if you quit halfway, has a Skip Setup button, and ends in Sessions. Choosing the Dock no longer restarts it or edits its list.</li><li>Side A asks before it adds its line to <code>~/.zshrc</code> and before it carries your sessions on with a second account. It asks for notifications when the first one is due, not at the first launch.</li><li>The menu says when Side A needs Apple&#39;s Command Line Tools, and installs them.</li><li>New <code>claude</code> and <code>codex</code> commands run without Pool when Side A isn&#39;t there to answer, and Settings &gt; Pool says when quitting Side A would stop your running sessions.</li><li>Sessions that start, finish or ask something show up sooner, and Side A uses much less processor time, also while a request waits in the notch.</li><li>Search finds what your sessions just wrote almost at once.</li><li>A Codex session&#39;s context is no longer shown at up to twice its size.</li><li>Add to Message in Changes keeps the Sessions window open, and comments you haven&#39;t sent survive switching sessions and quitting.</li><li>A question from Claude shows once in Sessions, without an empty bar.</li><li>Waiting, ready and limited sessions are easier to tell apart in light mode, and Increase Contrast makes them stronger.</li><li>The first time you turn on Side A Remote, the pairing code opens by itself. Settings &gt; iPhone says how your Mac can be reached, no longer asks for Tailscale when it isn&#39;t needed, and says what to do when Side A can&#39;t open a port.</li><li>Paired iPhones and iPads are listed by model, apart from linked computers, and you can rename them. After you pair a new iPhone, Side A offers to unpair the old one, and unpairing works at once, even when the Keychain or the network fails.</li><li>You can pair an iPhone without its camera: click Copy Link on the Mac and tap Paste in the scanner.</li><li>On the iPhone, the terminal has themes and a choice of fonts, scrolls back with one finger, and always has ⇧Tab, ⌃C and a new-line key on its key bar. Its colours are easier to read, long pastes arrive whole, a tap no longer pastes text copied on the Mac, and Face ID is asked for once, not on every reconnect.</li><li>Side A Remote connects faster and opens even while the Mac&#39;s app is stuck. It says when Side A was quit or Remote was turned off, says at once when your Mac has lost power or its connection, and a short drop no longer flashes Reconnecting.</li><li>On the iPhone, a computer has the same name everywhere, also in widgets, notifications and errors and after you rename it on the computer. With more than one computer, a notification says which one is asking, and one that is off no longer makes All Macs look broken.</li><li>On the iPhone, a notification you already answered opens its session and says so, a stuck session&#39;s card opens its terminal, and search says which computers were offline. Errors say what couldn&#39;t be done, a computer&#39;s addresses and keys are under Test Connection, and the Privacy screen says what calls and dictation send.</li><li>When you pair a Linux or Windows computer, the iPhone gives that computer&#39;s steps once it has reached it, not a Mac&#39;s.</li><li>On Linux, Side A and its sessions keep running after you log out, and you can reply from your iPhone to Claude Code or Codex running in your own tmux. The phone offers the folders you used Claude Code in lately when you start a session, and <code>sidead rename</code> names a paired phone. <code>sidead</code> says in one sentence what is wrong with a command.</li><li>A folder whose name contains tmux&#39;s own codes, like <code>#(…)</code>, can no longer run a command when a session starts in it.</li><li>A project can now keep one Claude account. In New Session, open the account menu and choose <strong>Account for</strong> your project; the same choice is in the &quot;…&quot; menu of any of its sessions. Its sessions start on that account, <code>claude</code> typed in the project&#39;s folders and worktrees uses it too with Switch in Terminal, and Autopilot leaves them there. When that account is full they wait for it, and when it is signed out Side A asks you to sign in instead of using another. <code>sidea use</code> and an account picked for one session still win.</li><li>A request with a very long address or name now reaches your iPhone as a notification instead of being dropped.</li><li>Keys and passwords written as settings, like DB_PASSWORD or AWS_SECRET_ACCESS_KEY, are now hidden in errors and summaries sent to your iPhone.</li><li>Side A no longer writes cache files inside its own app, which broke the app&#39;s signature and made updates download in full instead of as a small patch.</li><li>Autopilot now changes accounts much less. It stays on an account until a limit is really near, moves next to an account without a 5-hour limit when there is one, and no longer moves because an account&#39;s usage hasn&#39;t been read yet, because the Mac&#39;s login couldn&#39;t be checked while offline, or because of a reading left over from before a move.</li><li>A First account now takes over from a Normal one only when it has plenty of room, and at most once a day; it still goes first whenever a move is needed. New <code>claude</code> commands join the account your sessions already use when it has no 5-hour limit, instead of starting on another one.</li><li>Claude Code sessions started while Autopilot and Continue sessions once a limit lifts are on now start with Claude Code&#39;s own &quot;This session belongs to another account&quot; question turned off, in any terminal with Switch in Terminal and in sessions Side A hosts. Pinned terminals, <code>claude --continue</code> and <code>--resume</code>, and a value you set yourself are left alone. For sessions already running, Side A now also answers that question in a narrow window, such as one opened from your iPhone, and when it appears well after a move. (Reading wrapped messages is an idea from brandedDaniel&#39;s fork.)</li><li>Mad Max, a new switch in Settings &gt; Notch that is off until you turn it on, accepts every permission request from Claude Code, Codex and Antigravity at once, including the ones Claude Code still asks for with permissions skipped. Questions and plans still come to you.</li><li>Mad Max&#39;s guards block what it should never run, such as <code>rm -rf</code>, force pushes, sudo, credentials files and changes to agent settings, also in sessions that skip permissions. You can turn each guard off, add your own lines, or have guarded calls in Claude Code ask you instead.</li><li>History and conversations no longer miss messages, or keep one that was withdrawn, after Claude Code takes back a reply; a conversation with half an emoji in it, or one whose subagent&#39;s transcript was rewritten, shows up in search again.</li><li>Removing a worktree from Side A now always keeps ignored files such as <code>.env</code> inside a source folder named <code>build</code> or <code>target</code>, untracked files your Git settings hide, and your changes to files you told Git to skip.</li><li>Account logins now survive a session renewing one right after a swap was cut short, and moving a session to another computer while its account is being swapped no longer signs the other account out.</li><li>A conversation is no longer lost when Side A stops while putting it away for a move, and one unreadable transcript no longer empties the usage report.</li><li>A session in a new worktree no longer gets a copy of an <code>.env</code> file that the worktree&#39;s commit doesn&#39;t ignore, so the agent can&#39;t commit your keys by accident.</li><li>Your iPhone no longer gets false or repeated notices that your Mac has gone quiet, and learns sooner when the Mac is offline.</li><li>While a sign-in waits for your browser, its account now shows Cancel instead of a spinner, so after closing the tab you can end it there, and automatic updates no longer wait for it.</li><li>On Linux and Windows (WSL 2), limits keep updating instead of stopping when Anthropic asks for fewer reads, and an account nobody used for a while no longer says &quot;Sign in again&quot;: the phone can start the session that renews it.</li><li>On Linux and Windows (WSL 2), Side A Remote can now quit sessions, a second Ctrl-C ends <code>sidead</code> at once, and <code>sidead pair</code> stops waiting for an iPhone that went away.</li></ul></details>
+  </div>
+</article>
+<article class="cl-entry" id="v0.5.76" data-channel="mac" data-version="0.5.76" data-platforms="mac">
   <aside class="cl-rail">
     <div class="cl-rail-inner">
       <div class="cl-ver-row">
@@ -165,57 +185,6 @@
     <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">1 change</span></summary><ul class="cl-detail-list"><li><code>sidead</code> on Linux and Windows (WSL 2) now shares session-move transfer validation and event subscription state with Side A on Mac, invokes early transcript subscription callbacks received before the initial welcome completes, and benefits from the updated push relay with silent sleep handling and improved tunnel reliability.</li></ul></details>
   </div>
 </article>
-<article class="cl-entry" id="sidead-v0.2.0" data-channel="sidead" data-version="0.2.0" data-platforms="linux">
-  <aside class="cl-rail">
-    <div class="cl-rail-inner">
-      <div class="cl-ver-row">
-        <a class="cl-ver" href="#sidead-v0.2.0" data-permalink="sidead-v0.2.0">Linux 0.2.0</a>
-      </div>
-      
-      <div class="cl-chips"><span class="cl-chip cl-chip-linux">Linux &amp; WSL</span></div>
-      <div class="cl-links">
-        <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/sidead-v0.2.0" target="_blank" rel="noopener">Release ↗</a>
-        <a href="https://github.com/arnenoori/side-a-source/blob/main/releases/sidead-v0.2.0.md" target="_blank" rel="noopener">Markdown</a>
-      </div>
-    </div>
-  </aside>
-  <div class="cl-body">
-    <div class="cl-visual cl-v-ask" aria-hidden="true">
-  <div class="cl-win cl-ask">
-    <div class="cl-ask-head"><span class="cl-mark cl-mark-claude">✻</span><b>Claude Code</b><em>devbox · now</em></div>
-    <p class="cl-ask-title">Run <code>npm test</code>?</p>
-    <div class="cl-ask-actions">
-      <span class="cl-ask-btn">Deny</span>
-      <span class="cl-ask-btn">Always</span>
-      <span class="cl-ask-btn is-primary">Allow</span>
-    </div>
-    <p class="cl-ask-foot"><i class="cl-faceid"></i>Face ID for the risky ones</p>
-  </div>
-</div>
-    <ul class="cl-highlights"><li>Allow and Deny from your iPhone: run <code>sidead hooks on</code> and Claude Code&#39;s permission requests on this computer go to Side A Remote, with Face ID for the risky ones. &quot;Always&quot; rules and &quot;Allow and accept edits&quot; work too. <code>sidead hooks off</code> takes the hook out again, and with the daemon stopped Claude Code asks in the terminal as usual.</li><li>Upgrade: run the install line again, <code>curl -fsSL https://getsidea.com/install.sh | sh</code>.</li><li>Not yet: questions and plans, Codex requests, Autopilot, photos, the terminal view.</li></ul>
-    
-  </div>
-</article>
-<article class="cl-entry" id="sidead-v0.1.0" data-channel="sidead" data-version="0.1.0" data-platforms="linux">
-  <aside class="cl-rail">
-    <div class="cl-rail-inner">
-      <div class="cl-ver-row">
-        <a class="cl-ver" href="#sidead-v0.1.0" data-permalink="sidead-v0.1.0">Linux 0.1.0</a>
-      </div>
-      
-      <div class="cl-chips"><span class="cl-chip cl-chip-linux">Linux &amp; WSL</span></div>
-      <div class="cl-links">
-        <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/sidead-v0.1.0" target="_blank" rel="noopener">Release ↗</a>
-        <a href="https://github.com/arnenoori/side-a-source/blob/main/releases/sidead-v0.1.0.md" target="_blank" rel="noopener">Markdown</a>
-      </div>
-    </div>
-  </aside>
-  <div class="cl-body">
-    
-    <ul class="cl-highlights"><li>Install: <code>curl -fsSL https://getsidea.com/install.sh | sh</code>, then <code>sidead pair</code>.</li><li>Lists and reads running sessions, takes replies, starts sessions in tmux, and shows each Claude account&#39;s limits.</li><li>Reaches the phone over Tailscale, the same network, or Side A&#39;s relay (on by default; <code>--no-relay</code> turns it off).</li><li>Not yet: approving permission requests from the phone, questions and plans, Autopilot, photos, the terminal view.</li></ul>
-    
-  </div>
-</article>
 <article class="cl-entry" id="v0.5.74" data-channel="mac" data-version="0.5.74" data-platforms="mac iphone">
   <aside class="cl-rail">
     <div class="cl-rail-inner">
@@ -303,7 +272,7 @@
     <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">8 changes</span></summary><ul class="cl-detail-list"><li>Search is much faster on both Mac and Side A Remote, cancels an older search as soon as you type a new one, and caches recent results.</li><li>Opening a conversation, switching between sessions and reading new messages while a session works are faster on both Mac and Side A Remote: Side A no longer reloads a transcript several times when a session opens or streams, reads only new entries as a turn runs, and keeps recent conversations warm on your iPhone.</li><li>Starting a new hosted session and opening Clean Up or History are much faster: Clean Up now scans disk usage in one pass for all time windows and checks worktrees in parallel, and Side A caches recent project, model and cleanup lookups instead of rescanning on every open.</li><li>Switching panes in Settings is immediate, with no one-frame flash when changing tabs, no background polling in panes you aren&#39;t looking at, and shorter, clearer descriptions.</li><li>Settings search now opens the setting you click directly, keeps your search history working, finds the eleven settings that were missing from search, routes Wi-Fi queries to iPhone, and no longer leaves stray highlight boxes or flashes dialogs when closing.</li><li>On Side A Remote, pinning, archiving, renaming, switching models, quitting sessions, managing queued messages and toggling Calls, Autopilot or Rotation update immediately instead of waiting for your Mac to answer, and roll back if the Mac refuses.</li><li>On Side A Remote, Settings no longer stutters while a session is streaming, and the Calls settings row no longer jumps or retries continuously while your Mac is offline.</li><li>Forking a Codex session from your iPhone or Mac now keeps the session&#39;s account instead of failing with a missing-account error, and signing out of an account clears its stale usage state cleanly.</li></ul></details>
   </div>
 </article>
-<article class="cl-entry" id="v0.5.71" data-channel="mac" data-version="0.5.71" data-platforms="mac iphone" hidden data-archive="true">
+<article class="cl-entry" id="v0.5.71" data-channel="mac" data-version="0.5.71" data-platforms="mac iphone">
   <aside class="cl-rail">
     <div class="cl-rail-inner">
       <div class="cl-ver-row">
@@ -542,6 +511,57 @@
     
     <ul class="cl-highlights"><li>The menu no longer says &quot;Update didn&#39;t install&quot; under &quot;Updated to&quot; when the Mac is already on the new version.</li><li>Pool mode notices a limit that reset early, such as a weekly reset you redeemed: the account takes requests again as soon as a reading shows the limit emptied, and when every account is resting the pool tries one again every so often.</li><li>An error about an account or pool mode goes away once that account signs in, renews or switches, or pool mode starts. An account you signed in to again no longer keeps its &quot;Sign in again&quot; label beside a working Use button.</li><li>A Claude Code installed with npm (in <code>~/.npm-global/bin</code>) is found when you sign in to an account.</li><li>The Sessions window says &quot;Can&#39;t Open This Conversation&quot; only for the conversation that failed to load, not for other errors.</li><li>The red error under Remote settings goes away once the thing that failed works again.</li><li>The Mac no longer says &quot;Reconnecting…&quot; about a phone whose connection dot is still green.</li><li>The folder that holds the pool&#39;s key is closed to other accounts on the Mac.</li><li>Side A for Linux is out, with Windows through WSL 2 as a preview: <code>curl -fsSL https://getsidea.com/install.sh | sh</code>. See getsidea.com/linux and getsidea.com/windows.</li></ul>
     <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">13 changes</span></summary><ul class="cl-detail-list"><li>Pool mode notices a limit reset early, such as a weekly reset you redeemed: the account takes requests again as soon as a reading shows the limit emptied, instead of resting until the old reset time, and when every account is resting the pool tries one again every so often in case its limit was reset.</li><li>Side A for Linux, and for Windows through WSL 2 as a preview, can be installed with <code>curl -fsSL https://getsidea.com/install.sh | sh</code>: it picks the package for your computer, checks its SHA-256 sum and installs <code>sidead</code> for your user. The Linux page on getsidea.com lists what works and what does not yet.</li><li>On Linux, <code>sidead</code> reaches your iPhone from anywhere through Side A&#39;s relay unless you pass <code>--no-relay</code>, as the Mac does; <code>--relay URL</code> names another relay.</li><li>Side A Remote&#39;s terminal no longer says &quot;Process Exited&quot; when the real reason is a cancelled Face ID, a phone that is no longer paired, an app that needs updating, or too many screens open; each says what happened, and a cancelled Face ID or a full screen limit offers Try Again.</li><li>An error about an account or pool mode now goes away once that account signs in, renews or switches, or pool mode starts, instead of staying in the menu. An account you signed in to again no longer keeps its &quot;Sign in again&quot; label beside a working Use button.</li><li>Side A Remote no longer says &quot;Denied&quot; on a request you denied after the Mac had already allowed it; the row says what the Mac did. An answer from your phone that settled the request after a flaky connection now reads as delivered instead of &quot;Answered on the Mac first&quot;.</li><li>The Sessions window no longer says &quot;Can&#39;t Open This Conversation&quot; when something else went wrong, such as a terminal that wouldn&#39;t open or a quit that skipped a session; that message now shows only for the conversation that failed to load.</li><li>The red error under Remote settings (a relay key that couldn&#39;t be read, or a pairing or revoke that couldn&#39;t be saved) now goes away once that works again, instead of staying until you restart Side A.</li><li>Side A Remote no longer flips a session back to &quot;Needs you&quot; with no buttons after you answer it while the connection is reconnecting; the row goes back to working, and returns to &quot;Needs you&quot; only if the answer never gets through.</li><li>Side A Remote no longer reads out &quot;Reconnecting…&quot; (in VoiceOver, the Mac menu and the Mac&#39;s status sheet) while its connection dot is still green during a brief drop; the text now follows the dot.</li><li>Side A Remote shows a session&#39;s memory the way the Mac does, so a process that reads 1.0 GB on the Mac no longer reads 1.1 GB on the phone.</li><li>The folder that holds the pool&#39;s key is now closed to other accounts on the Mac, including one that an earlier version created open.</li><li>A Claude Code installed with npm (in <code>~/.npm-global/bin</code>) is now found when you sign in to an account, the same as everywhere else in Side A, instead of saying to install Claude Code first.</li></ul></details>
+  </div>
+</article>
+<article class="cl-entry" id="sidead-v0.2.0" data-channel="sidead" data-version="0.2.0" data-platforms="linux" hidden data-archive="true">
+  <aside class="cl-rail">
+    <div class="cl-rail-inner">
+      <div class="cl-ver-row">
+        <a class="cl-ver" href="#sidead-v0.2.0" data-permalink="sidead-v0.2.0">Linux 0.2.0</a>
+      </div>
+      <time datetime="2026-11-25">Nov 25, 2026</time>
+      <div class="cl-chips"><span class="cl-chip cl-chip-linux">Linux &amp; WSL</span></div>
+      <div class="cl-links">
+        <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/sidead-v0.2.0" target="_blank" rel="noopener">Release ↗</a>
+        <a href="https://github.com/arnenoori/side-a-source/blob/main/releases/sidead-v0.2.0.md" target="_blank" rel="noopener">Markdown</a>
+      </div>
+    </div>
+  </aside>
+  <div class="cl-body">
+    <div class="cl-visual cl-v-ask" aria-hidden="true">
+  <div class="cl-win cl-ask">
+    <div class="cl-ask-head"><span class="cl-mark cl-mark-claude">✻</span><b>Claude Code</b><em>devbox · now</em></div>
+    <p class="cl-ask-title">Run <code>npm test</code>?</p>
+    <div class="cl-ask-actions">
+      <span class="cl-ask-btn">Deny</span>
+      <span class="cl-ask-btn">Always</span>
+      <span class="cl-ask-btn is-primary">Allow</span>
+    </div>
+    <p class="cl-ask-foot"><i class="cl-faceid"></i>Face ID for the risky ones</p>
+  </div>
+</div>
+    <ul class="cl-highlights"><li>Allow and Deny from your iPhone: run <code>sidead hooks on</code> and Claude Code&#39;s permission requests on this computer go to Side A Remote, with Face ID for the risky ones. &quot;Always&quot; rules and &quot;Allow and accept edits&quot; work too. <code>sidead hooks off</code> takes the hook out again, and with the daemon stopped Claude Code asks in the terminal as usual.</li><li>Upgrade: run the install line again, <code>curl -fsSL https://getsidea.com/install.sh | sh</code>.</li><li>Not yet: questions and plans, Codex requests, Autopilot, photos, the terminal view.</li></ul>
+    
+  </div>
+</article>
+<article class="cl-entry" id="sidead-v0.1.0" data-channel="sidead" data-version="0.1.0" data-platforms="linux" hidden data-archive="true">
+  <aside class="cl-rail">
+    <div class="cl-rail-inner">
+      <div class="cl-ver-row">
+        <a class="cl-ver" href="#sidead-v0.1.0" data-permalink="sidead-v0.1.0">Linux 0.1.0</a>
+      </div>
+      <time datetime="2026-11-25">Nov 25, 2026</time>
+      <div class="cl-chips"><span class="cl-chip cl-chip-linux">Linux &amp; WSL</span></div>
+      <div class="cl-links">
+        <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/sidead-v0.1.0" target="_blank" rel="noopener">Release ↗</a>
+        <a href="https://github.com/arnenoori/side-a-source/blob/main/releases/sidead-v0.1.0.md" target="_blank" rel="noopener">Markdown</a>
+      </div>
+    </div>
+  </aside>
+  <div class="cl-body">
+    
+    <ul class="cl-highlights"><li>Install: <code>curl -fsSL https://getsidea.com/install.sh | sh</code>, then <code>sidead pair</code>.</li><li>Lists and reads running sessions, takes replies, starts sessions in tmux, and shows each Claude account&#39;s limits.</li><li>Reaches the phone over Tailscale, the same network, or Side A&#39;s relay (on by default; <code>--no-relay</code> turns it off).</li><li>Not yet: approving permission requests from the phone, questions and plans, Autopilot, photos, the terminal view.</li></ul>
+    
   </div>
 </article>
 <article class="cl-entry" id="v0.5.60" data-channel="mac" data-version="0.5.60" data-platforms="mac iphone" hidden data-archive="true">
@@ -1750,7 +1770,7 @@
       <div class="cl-ver-row">
         <a class="cl-ver" href="#v0.3.1" data-permalink="v0.3.1">0.3.1</a>
       </div>
-      
+      <time datetime="2026-09-07">Sep 7, 2026</time>
       <div class="cl-chips"><span class="cl-chip cl-chip-mac">Mac</span></div>
       <div class="cl-links">
         <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/v0.3.1" target="_blank" rel="noopener">Release ↗</a>
@@ -1849,7 +1869,7 @@
       <p class="cl-empty" id="cl-empty" hidden>No releases match that filter.</p>
 
       <div class="cl-archive-bar" id="cl-archive-bar">
-        <button type="button" class="cl-show-all" id="cl-show-all">Show all 76 earlier releases</button>
+        <button type="button" class="cl-show-all" id="cl-show-all">Show all 77 earlier releases</button>
       </div>
     </main>
 
