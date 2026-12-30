@@ -6,25 +6,46 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Side A</title>
         <item>
+            <title>0.5.78</title>
+            <pubDate>Wed, 30 Dec 2026 09:44:14 -0800</pubDate>
+            <link>https://getsidea.com</link>
+            <sparkle:version>86</sparkle:version>
+            <sparkle:shortVersionString>0.5.78</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.78
+
+- **Autopilot moves running sessions again:** On some Macs, sessions stayed on a full Claude account after Autopilot switched, until you ran `/login`. They now follow the switch, and Side A tells you if any were left behind.
+- **No more false 100%:** After `/login` in a terminal, the old account's limit no longer counts against the new one, and limit notifications are corrected or dropped when a newer reading says otherwise.
+- **Antigravity adds itself:** The account you use in `agy` shows up with its limits, without another sign-in.
+- **Easier permissions:** When Side A needs Screen Recording or Accessibility, it opens the right list in System Settings with its icon ready to drag in.
+- **See everything you allow:** Permission requests now spell out all they ask for, and more risky commands need a click, or Face ID on iPhone.
+- **Control sessions from other apps:** In Settings > Sessions, choose which computers a local MCP app can use to check on, start and message your hosted sessions.
+- **Safer with your iPhone:** Changes no longer shows what is in secret files such as `.env`. Denying with a message, renaming a session and changing Quick Commands need the phone unlocked, and version 1.7 of the iPhone app.
+- **Fixes:** Repositories and folder names can no longer make Side A run something, and Remove Side A also unlinks your other computers and deletes your OpenAI key.
+
+macOS 14 or later. Apple Silicon and Intel. Free.
+]]></description>
+            <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA-0.5.78-macOS-universal.tar.xz" length="29581860" type="application/octet-stream" sparkle:edSignature="GX1DZTXQEiQMYpGJwLu1NvTkwB+haIygIpfIlEUpmkAbu0BHx43U4caWyRBRS/hK84HUWMLyexJQkGSzHdcNCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-85.delta" sparkle:deltaFrom="85" length="8587182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iEsYu4arLCvdKzC5npqs5xM88j3pCk8CzH92Wdxu+1JvmvEQK+thg+KA/c5Wcip2NJKWydzPaBtz47Ty9G2NCA=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-84.delta" sparkle:deltaFrom="84" length="12710398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="23VFzW5xlJE+fwoyvcA+xPbydg3Cq2OcznYDL90WdGHz9XuBBr7iKGRnRxZkKE1uu7f9sujPB+gNlZlkEJ8tAg=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-83.delta" sparkle:deltaFrom="83" length="12854274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Egs4lrK8xU9JULabfWPLrdfFLVcNldR18wHMrbWfm4SdskRYD2ltsnPJY0RpNw/lOP+Vs6/S6pK2pT5q+zqXDA=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-82.delta" sparkle:deltaFrom="82" length="17012730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qCxOayBnF0nh1sdW6L/t169mhIupOs8zQkCCA6gySvSfA5GsseYNm9SoRwmcf443KjK6FluF+V1Eh5o7M7Y4CA=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-81.delta" sparkle:deltaFrom="81" length="17358326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ksOgExvDAFdotG/QYTxMFoDL0dEsjqdLF77gPUkDs4rH6jXnleBY0kD3vSVjxfIz3laqa8nysxxftu5f6RjfBw=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-80.delta" sparkle:deltaFrom="80" length="18874678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s0cLOHiepEKJ49s+xoH5AQc4WL1gtj9BGg3pGxAd2YGnDCOJOOPbP44/OjrU9gJ6ttTDUxMvXZcGZdmKk4aIDw=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-79.delta" sparkle:deltaFrom="79" length="19623526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R9ksf7TVhn+mvOY7OZwa48tlomTKVJx6GyCOWRYmjYywyY5cIgyi5YcOZCUVwfK+pTzxH+SY6RFM+ZmRUk2iCA=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-78.delta" sparkle:deltaFrom="78" length="20445618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1o8uxZmlDXaRVdVNyOJXWVhXPYga2fJ0p9kk0nXc9IL1UsLIqCXpT8Bk+KtWsjsWmngtkc42tSo2dG84i6n3Dg=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-77.delta" sparkle:deltaFrom="77" length="20466878" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b84zy71fq5Ev2h1uKaivEnfPr4qGw7LdbWE7DSuk0vf9I6Wk1QSzsDooJD1jcgEUbYw176pZYf0s3IrDE8luBw=="/>
+                <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.78/SideA86-76.delta" sparkle:deltaFrom="76" length="20976626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zJt89zmjLZa2HUnVZTWGPBqB30uePZeKsjDitstYihPnGHohNWj1Eg9xh2Pzmj1vnFPfKsA0OZELiARWpG9NDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5.77</title>
             <pubDate>Fri, 25 Dec 2026 16:12:13 -0800</pubDate>
             <link>https://getsidea.com</link>
             <sparkle:version>85</sparkle:version>
             <sparkle:shortVersionString>0.5.77</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Side A 0.5.77
-
-- **Answer from the Sessions window:** Allow or deny what Claude Code and Codex ask for, and answer Claude's questions, without the notch or a phone. The menu shows which sessions wait and what they ask, and ⌘K finds actions, accounts and settings too.
-- **Your sessions run in Side A:** Sessions you start there run in Side A itself, so the mode, account and worktree you pick apply. Opening them in your terminal is a choice.
-- **One account per project:** Keep a project on one Claude account; its sessions wait for that account when it is full instead of moving.
-- **Calmer Autopilot:** It changes accounts much less often, and no longer moves on old or missing readings.
-- **Mad Max, off until you turn it on:** Accepts permission requests for you, with guards for things like `rm -rf`, force pushes and credentials files.
-- **Better with your iPhone:** Name paired phones, unpair them at once, scroll back in the iPhone's terminal, and open Side A Remote even while the Mac's app is stuck. Get version 1.6 of the iPhone app for all of it.
-- **An easier start:** Setup can be skipped or continued later. When you pick an account for your terminal, Side A asks before it adds its line to `~/.zshrc`.
-- **Fixes:** Account logins, conversations and ignored files such as `.env` are safer during moves and clean-ups. Side A uses much less processor time, and later updates download as small patches again.
-
-macOS 14 or later. Apple Silicon and Intel. Free.
-]]></description>
             <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA-0.5.77-macOS-universal.tar.xz" length="29295484" type="application/octet-stream" sparkle:edSignature="jkNjwqNJ3E0tYQvAOtD6HD/pOWRiwtAxmGzE57k+tIr3Ry2hCqUgMeg1cWDsLaTfRMZllDPN7KdGp+1WkOuwAw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/arnenoori/side-a-releases/releases/download/v0.5.77/SideA85-84.delta" sparkle:deltaFrom="84" length="11885506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rRfAD9vjT156ZPr3MG+pXsXHnVdactMkh7mRRhOKQk+5VXg85tA2TC/n3Hm1ehg5Jat/O5duBMQ1lAXZM78nCw=="/>
@@ -85,6 +106,6 @@ macOS 14 or later. Apple Silicon and Intel. Free.
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: lW6KXSiQvw3CJKhR8pK+NOo+UIFMadItf/y0PDE1R2TyKUtHp4rO151vxA2t32ODuMk/h9GCmWNTUOB0Z5V/DA==
-length: 14250
+edSignature: lBT1tvtKx5/UMuCWoXwzfB0EbUYT8TEll9hhj9UEGx/w1UwVKlwfXd2yFY1e14WYM3HBnt5Apm0FI5IPGEq6Cg==
+length: 19068
 -->
