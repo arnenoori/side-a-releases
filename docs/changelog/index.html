@@ -44,7 +44,7 @@
           <div class="cl-hero-title">
             <h1>Changelog</h1>
             <p class="cl-meta">
-              <span class="cl-live" id="cl-live-badge" role="status">85 releases</span>
+              <span class="cl-live" id="cl-live-badge" role="status">86 releases</span>
               <a href="https://github.com/arnenoori/side-a-releases/releases" target="_blank" rel="noopener">GitHub Releases</a>
               <span class="cl-sep" aria-hidden="true">·</span>
               <a href="https://github.com/arnenoori/side-a-source/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Raw CHANGELOG.md</a>
@@ -71,7 +71,27 @@
       </section>
 
       <section class="cl-timeline" id="cl-timeline" aria-label="Release history">
-        <article class="cl-entry" id="v0.5.77" data-channel="mac" data-version="0.5.77" data-platforms="mac iphone linux">
+        <article class="cl-entry" id="v0.5.78" data-channel="mac" data-version="0.5.78" data-platforms="mac iphone">
+  <aside class="cl-rail">
+    <div class="cl-rail-inner">
+      <div class="cl-ver-row">
+        <a class="cl-ver" href="#v0.5.78" data-permalink="v0.5.78">0.5.78</a>
+      </div>
+      <time datetime="2026-12-30">Dec 30, 2026</time>
+      <div class="cl-chips"><span class="cl-chip cl-chip-mac">Mac</span><span class="cl-chip cl-chip-iphone">iPhone</span></div>
+      <div class="cl-links">
+        <a class="cl-release-link" href="https://github.com/arnenoori/side-a-releases/releases/tag/v0.5.78" target="_blank" rel="noopener">Release ↗</a>
+        <a href="https://github.com/arnenoori/side-a-source/blob/main/CHANGELOG.md#0578--2026-12-30" target="_blank" rel="noopener">Markdown</a>
+      </div>
+    </div>
+  </aside>
+  <div class="cl-body">
+    
+    <ul class="cl-highlights"><li class="cl-has-lead"><strong class="cl-lead">Autopilot moves running sessions again</strong><span class="cl-text">On some Macs, sessions stayed on a full Claude account after Autopilot switched, until you ran <code>/login</code>. They now follow the switch, and Side A tells you if any were left behind.</span></li><li class="cl-has-lead"><strong class="cl-lead">No more false 100%</strong><span class="cl-text">After <code>/login</code> in a terminal, the old account&#39;s limit no longer counts against the new one, and limit notifications are corrected or dropped when a newer reading says otherwise.</span></li><li class="cl-has-lead"><strong class="cl-lead">Antigravity adds itself</strong><span class="cl-text">The account you use in <code>agy</code> shows up with its limits, without another sign-in.</span></li><li class="cl-has-lead"><strong class="cl-lead">Easier permissions</strong><span class="cl-text">When Side A needs Screen Recording or Accessibility, it opens the right list in System Settings with its icon ready to drag in.</span></li><li class="cl-has-lead"><strong class="cl-lead">See everything you allow</strong><span class="cl-text">Permission requests now spell out all they ask for, and more risky commands need a click, or Face ID on iPhone.</span></li><li class="cl-has-lead"><strong class="cl-lead">Control sessions from other apps</strong><span class="cl-text">In Settings &gt; Sessions, choose which computers a local MCP app can use to check on, start and message your hosted sessions.</span></li><li class="cl-has-lead"><strong class="cl-lead">Safer with your iPhone</strong><span class="cl-text">Changes no longer shows what is in secret files such as <code>.env</code>. Denying with a message, renaming a session and changing Quick Commands need the phone unlocked, and version 1.7 of the iPhone app.</span></li><li class="cl-has-lead"><strong class="cl-lead">Fixes</strong><span class="cl-text">Repositories and folder names can no longer make Side A run something, and Remove Side A also unlinks your other computers and deletes your OpenAI key.</span></li></ul>
+    <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">16 changes</span></summary><ul class="cl-detail-list"><li>In Settings &gt; Sessions, choose which computers a local MCP app can use. It can check progress or, with your permission, start and message hosted Claude Code and Codex sessions.</li><li>From a source checkout, you can run an optional HTTPS gateway for Claude on mobile and ChatGPT on the web. Approve each connection with a one-time Mac code and choose which computers it can use.</li><li>Denying a request from your iPhone with a message now needs the unlocked phone, or Face ID in a session that runs without asking, as a reply does. Update Side A Remote to keep sending one; a plain Deny works as before.</li><li>Changes on your iPhone no longer shows what is in secret files such as <code>.env</code>, only that they changed, and its folder list leaves out sign-in folders such as <code>.ssh</code>.</li><li>Starting or looking for worktrees, <code>@</code> file names and handoffs no longer run a program that a repository names as Git&#39;s file monitor or diff converter.</li><li>Remove Side A now also unlinks your other computers and deletes your OpenAI key from the Keychain.</li><li>A folder whose name hides terminal control characters can no longer run something when Side A opens it in Ghostty or iTerm, and project commands that hide characters are left out.</li><li>Renaming a session or changing Quick Commands from the iPhone now needs the phone unlocked, because agents on your computer can read those words. Update Side A Remote with the Mac.</li><li>A permission request now says everything it asks for: replacing every match in a file, deleting a notebook cell, running in the background, or the commands a plan lets through get a line of their own on the Mac and iPhone.</li><li>Running a command outside Claude Code&#39;s sandbox, searching secret files by pattern, and dangerous commands run through Monitor, PowerShell or an MCP server now need a click, or Face ID on iPhone, as <code>rm -rf</code> does. Mad Max blocks them too, with a new guard for leaving the sandbox that you can turn off.</li><li>After <code>/login</code> in a terminal, the previous account&#39;s limit no longer counts as the new one&#39;s, so Side A no longer says an account is at 100% when it isn&#39;t, or moves your sessions off it. Sessions the old limit stopped still go on with the new login.</li><li>A limit notification waiting for you to leave the Mac is corrected or dropped when a newer reading says otherwise, and an account that was reset early warns you again when it fills up.</li><li>The Antigravity account you use in <code>agy</code> is now added on its own, so its limits show in the menu and in Settings &gt; Usage without another sign-in. If you sign <code>agy</code> in to a different account, that one is added too, and the first asks you to sign in instead of showing the other&#39;s limits.</li><li>The Sessions board and Mac notifications now show the command itself, not the agent&#39;s description of it, and offer Allow only when all of it shows.</li><li>When Side A needs Screen Recording or Accessibility, it opens the right list in System Settings with a bar under it: drag Side A&#39;s icon up into the list. For Screen Recording, Settings &gt; iPhone then has a button that reopens Side A, which macOS needs before it counts.</li><li>Autopilot moves running Claude sessions again on Macs with an old <code>~/.claude/.credentials.json</code>. The account changed in Side A, but the sessions stayed on the full one until you ran <code>/login</code>. Side A now updates that file&#39;s date, never its contents, whenever it changes a login, and tells you if sessions were left behind.</li></ul></details>
+  </div>
+</article>
+<article class="cl-entry" id="v0.5.77" data-channel="mac" data-version="0.5.77" data-platforms="mac iphone linux">
   <aside class="cl-rail">
     <div class="cl-rail-inner">
       <div class="cl-ver-row">
@@ -272,7 +292,7 @@
     <details class="cl-more"><summary><span class="cl-more-chev" aria-hidden="true"></span>Full release notes<span class="cl-more-count">8 changes</span></summary><ul class="cl-detail-list"><li>Search is much faster on both Mac and Side A Remote, cancels an older search as soon as you type a new one, and caches recent results.</li><li>Opening a conversation, switching between sessions and reading new messages while a session works are faster on both Mac and Side A Remote: Side A no longer reloads a transcript several times when a session opens or streams, reads only new entries as a turn runs, and keeps recent conversations warm on your iPhone.</li><li>Starting a new hosted session and opening Clean Up or History are much faster: Clean Up now scans disk usage in one pass for all time windows and checks worktrees in parallel, and Side A caches recent project, model and cleanup lookups instead of rescanning on every open.</li><li>Switching panes in Settings is immediate, with no one-frame flash when changing tabs, no background polling in panes you aren&#39;t looking at, and shorter, clearer descriptions.</li><li>Settings search now opens the setting you click directly, keeps your search history working, finds the eleven settings that were missing from search, routes Wi-Fi queries to iPhone, and no longer leaves stray highlight boxes or flashes dialogs when closing.</li><li>On Side A Remote, pinning, archiving, renaming, switching models, quitting sessions, managing queued messages and toggling Calls, Autopilot or Rotation update immediately instead of waiting for your Mac to answer, and roll back if the Mac refuses.</li><li>On Side A Remote, Settings no longer stutters while a session is streaming, and the Calls settings row no longer jumps or retries continuously while your Mac is offline.</li><li>Forking a Codex session from your iPhone or Mac now keeps the session&#39;s account instead of failing with a missing-account error, and signing out of an account clears its stale usage state cleanly.</li></ul></details>
   </div>
 </article>
-<article class="cl-entry" id="v0.5.71" data-channel="mac" data-version="0.5.71" data-platforms="mac iphone">
+<article class="cl-entry" id="v0.5.71" data-channel="mac" data-version="0.5.71" data-platforms="mac iphone" hidden data-archive="true">
   <aside class="cl-rail">
     <div class="cl-rail-inner">
       <div class="cl-ver-row">
@@ -1869,7 +1889,7 @@
       <p class="cl-empty" id="cl-empty" hidden>No releases match that filter.</p>
 
       <div class="cl-archive-bar" id="cl-archive-bar">
-        <button type="button" class="cl-show-all" id="cl-show-all">Show all 77 earlier releases</button>
+        <button type="button" class="cl-show-all" id="cl-show-all">Show all 78 earlier releases</button>
       </div>
     </main>
 
